@@ -1,0 +1,20 @@
+[project]
+name = "tcenergyscrapes"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sai", email = "ysaijagadeeshuh@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "ipykernel>=7.0.1",
+    "pathlib>=1.0.1",
+    "playwright>=1.55.0",
+    "pyyaml>=6.0.3",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
