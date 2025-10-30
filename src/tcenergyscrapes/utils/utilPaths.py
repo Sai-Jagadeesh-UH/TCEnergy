@@ -12,3 +12,5 @@ configs_path = base_path / 'configs'
 code_map = {i[0]: i[1]
             for i in zip(yaml.safe_load(open(configs_path / 'pipeCode.yml', 'r')),
                          yaml.safe_load(open(configs_path / 'pipeNames.yml', 'r')))}
+
+pipe_map = yaml.safe_load(open(configs_path / 'pipeMap.yml', 'r'))

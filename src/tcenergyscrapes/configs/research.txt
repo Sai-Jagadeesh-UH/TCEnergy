@@ -1,17 +1,20 @@
 
-Operational Vailability
+Operational Availability
 https://ebb.tceconnects.com/infopost/ReportViewer.aspx?/InfoPost/OperationallyAvailableCapacity&pAssetNbr=3005
 
-ANR Pipeline Company (ANR)
-ANR Storage Company (ANRSC)
-Bison Pipeline LLC (BISON)
-Blue Lake Gas Storage Company (BLGSC)
-Columbia Gas Transmission (TCO)
-Columbia Gulf Transmission (CGT)
-Crossroads Pipeline (XRD)
-Eaton Rapids Gas Storage System (ERGSS)
-Hardy Storage Company (HRD)
-Millennium Pipeline (MPC)
-Northern Border Pipeline Company (NBPL)
-Bison Pipeline LLC (BISON)
-TC Louisiana Intrastate Pipeline LLC (TCLI)
+No Notice Activity
+https://ebb.tceconnects.com/infopost/NoNotice.aspx?AssetNbr=3005
+
+
+ANR:    3005    ANR Pipeline Company (ANR)
+ANRSC:  3009    ANR Storage Company (ANRSC)
+BISON:  3031    Bison Pipeline LLC (BISON)
+BLGSC:  3014    Blue Lake Gas Storage Company (BLGSC)
+TCO:    51      Columbia Gas Transmission (TCO)
+CGT:    14      Columbia Gulf Transmission (CGT)
+XRD:    44      Crossroads Pipeline (XRD)
+ERGSS:  3012    Eaton Rapids Gas Storage System (ERGSS)
+HRD:    465     Hardy Storage Company (HRD)
+MPC:    26      Millennium Pipeline (MPC)
+NBPL:   3029    Northern Border Pipeline Company (NBPL)
+TCLI:   3119    TC Louisiana Intrastate Pipeline LLC (TCLI)
